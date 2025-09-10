@@ -165,11 +165,11 @@ html {
   z-index: 1000;
 }
 
-.dropdown_menu_links{
+.dropdown_menu_links {
   display: flex;
 }
 
-.dropdown_menu_links ul:first-child{
+.dropdown_menu_links ul:first-child {
   border: none;
 }
 
@@ -249,7 +249,7 @@ main {
   max-height: 90vh;
 }
 
-.hero img{
+.hero img {
   width: 100%;
   height: 100%;
 }
@@ -313,12 +313,23 @@ main {
   color: #e74c3c;
 }
 
+/* Iran Image */
+
+.iran_image {
+  height: auto;
+}
+
+.iran_image img {
+  width: 100%;
+  object-fit: cover;
+  height: 100%;
+}
+
 /* News Section */
 
 .news_section_wrapper {
   display: flex;
   gap: 8px;
-  max-height: 410px;
   width: 100%;
 }
 
@@ -554,4 +565,328 @@ main {
   color: #bbb;
   font-size: 12px;
   margin: 10px 0 0;
+}
+
+/* Responsive Design */
+
+/* Tablet and smaller desktop (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+  .top_header_content,
+  .nav_list,
+  .section_wrapper,
+  .footer_content {
+    max-width: 95%;
+    padding: 0 20px;
+  }
+
+  .quick_access_wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .quick_access_box {
+    min-width: 280px;
+    flex: 1 1 280px;
+  }
+
+  .news_section_wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .news_section_box {
+    width: 100%;
+    max-width: none;
+  }
+
+  .companies_list_wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .companies_box {
+    flex: 1 1 calc(33.333% - 10px);
+    min-width: 150px;
+  }
+
+  .dropdown_menu {
+    min-width: 600px;
+    left: 0;
+    transform: translateX(0) translateY(-10px);
+  }
+
+  .dropdown:hover .dropdown_menu {
+    transform: translateX(0) translateY(0);
+  }
+}
+
+/* Mobile landscape and small tablets (480px - 768px) */
+@media screen and (max-width: 768px) {
+  .top_header_content {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .top_header_left,
+  .top_header_right {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .header_main {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .header_main_btn_group {
+    text-align: center;
+  }
+
+  .header_main_btn {
+    display: block;
+    margin: 5px 0;
+    padding: 8px 15px;
+  }
+
+  .nav_list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav_item {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav_link {
+    border-bottom: 1px solid #ddd;
+  }
+
+  .dropdown_menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    width: 100%;
+    min-width: auto;
+    box-shadow: none;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+    display: none;
+  }
+
+  .dropdown:hover .dropdown_menu {
+    display: block;
+  }
+
+  .dropdown_menu_links {
+    flex-direction: column;
+  }
+
+  .dropdown_menu_links ul {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    min-width: auto;
+  }
+
+  .hero {
+    max-height: 60vh;
+  }
+
+  .quick_access_wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .quick_access_box {
+    width: 100%;
+    max-width: 400px;
+    min-width: auto;
+  }
+
+  .quick_access_box > ul {
+    width: 100%;
+  }
+
+  .news_section_secund_column_img {
+    max-height: 200px;
+  }
+
+  .companies_list_wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .companies_box {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer_content_links {
+    flex-direction: column;
+    padding: 0;
+    gap: 20px;
+  }
+
+  .footer_content_info {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer_content_info img {
+    order: -1;
+  }
+}
+
+/* Mobile portrait (320px - 480px) */
+@media screen and (max-width: 480px) {
+  .top_header {
+    padding: 5px 0;
+  }
+
+  .top_header_content {
+    padding: 0 10px;
+  }
+
+  .top_header_link {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+
+  .header_main {
+    padding: 10px;
+  }
+
+  .header_main_btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .nav_link {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+
+  .logo {
+    max-width: 150px;
+    height: auto;
+  }
+
+  .hero {
+    max-height: 50vh;
+  }
+
+  .section_wrapper {
+    padding: 0 15px;
+  }
+
+  .quick_access_box {
+    margin: 0 0 10px;
+    padding: 10px;
+  }
+
+  .quick_access_box > h4 {
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  .quick_access_box > ul > li > a {
+    font-size: 12px;
+    line-height: 1.5em;
+  }
+
+  .news_section_box_desc > p {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .news_section_third_column_box {
+    padding: 8px 15px;
+  }
+
+  .news_section_third_column_box > p {
+    font-size: 12px;
+  }
+
+  .companies_wrapper h1 {
+    font-size: 24px;
+  }
+
+  .companies_box > img {
+    width: 120px;
+    height: 68px;
+  }
+
+  .companies_box > a {
+    padding: 5px 15px;
+    font-size: 12px;
+  }
+
+  .footer_section h4 {
+    font-size: 14px;
+  }
+
+  .footer_section ul li a {
+    font-size: 12px;
+  }
+
+  .footer_copyright p {
+    font-size: 11px;
+  }
+}
+
+/* Extra small devices (max 320px) */
+@media screen and (max-width: 320px) {
+  .top_header_link {
+    font-size: 9px;
+    padding: 2px 4px;
+    gap: 2px;
+  }
+
+  .top_header_icon {
+    font-size: 12px;
+  }
+
+  .logo {
+    max-width: 120px;
+  }
+
+  .header_main_btn {
+    font-size: 11px;
+  }
+
+  .nav_link {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .hero {
+    max-height: 40vh;
+  }
+
+  .quick_access_box > h4 {
+    font-size: 11px;
+  }
+
+  .quick_access_box > ul > li > a {
+    font-size: 11px;
+  }
+
+  .dropdown_menu {
+    padding: 10px;
+  }
+
+  .dropdown_menu_links ul {
+    padding: 5px;
+  }
+
+  .dropdown_menu a {
+    font-size: 11px;
+    padding: 5px;
+  }
 }
